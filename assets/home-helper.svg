@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#fafaf9"/>
+  <!-- Browser chrome -->
+  <rect x="48" y="36" width="1184" height="648" rx="14" fill="#ffffff" stroke="#e5e5e0" stroke-width="1.5"/>
+  <rect x="48" y="36" width="1184" height="44" rx="14" fill="#f5f5f2"/>
+  <rect x="48" y="66" width="1184" height="14" fill="#f5f5f2"/>
+  <line x1="48" y1="80" x2="1232" y2="80" stroke="#e5e5e0" stroke-width="1"/>
+  <circle cx="76" cy="58" r="5.5" fill="#d6d3d1"/>
+  <circle cx="94" cy="58" r="5.5" fill="#d6d3d1"/>
+  <circle cx="112" cy="58" r="5.5" fill="#d6d3d1"/>
+  <rect x="440" y="46" width="400" height="24" rx="6" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="640" y="62" text-anchor="middle" font-size="11.5" fill="#78716c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">home-helper · workers + d1 + r2</text>
+
+  <!-- App Header -->
+  <text x="92" y="128" font-size="22" font-weight="650" fill="#1c1917" letter-spacing="-0.4">Home Helper</text>
+  <text x="92" y="150" font-size="13" fill="#78716c">Property ledger, tenant records, electricity metering &amp; audit trail</text>
+  <rect x="1062" y="110" width="126" height="32" rx="7" fill="#1c1917"/>
+  <text x="1125" y="130" text-anchor="middle" font-size="12" font-weight="500" fill="#fafaf9">Asia/Kolkata · INR</text>
+
+  <!-- KPI Row -->
+  <rect x="92" y="176" width="262" height="96" rx="10" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="112" y="204" font-size="12" fill="#78716c">Occupied Rooms</text>
+  <text x="112" y="242" font-size="30" font-weight="650" fill="#1c1917">08 / 10</text>
+  <text x="112" y="260" font-size="11" fill="#059669">80% occupancy</text>
+
+  <rect x="370" y="176" width="262" height="96" rx="10" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="390" y="204" font-size="12" fill="#78716c">Monthly Rent</text>
+  <text x="390" y="242" font-size="30" font-weight="650" fill="#1c1917">Tracked</text>
+  <text x="390" y="260" font-size="11" fill="#78716c">Per-period unique constraints</text>
+
+  <rect x="648" y="176" width="262" height="96" rx="10" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="668" y="204" font-size="12" fill="#78716c">Electricity Metering</text>
+  <text x="668" y="242" font-size="30" font-weight="650" fill="#1c1917">Automated</text>
+  <text x="668" y="260" font-size="11" fill="#78716c">Delta units × paise/unit rate</text>
+
+  <rect x="926" y="176" width="262" height="96" rx="10" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="946" y="204" font-size="12" fill="#78716c">Audit &amp; Documents</text>
+  <text x="946" y="242" font-size="30" font-weight="650" fill="#1c1917">R2 + D1</text>
+  <text x="946" y="260" font-size="11" fill="#78716c">Salted owner auth &amp; action log</text>
+
+  <!-- Main Table -->
+  <rect x="92" y="294" width="760" height="346" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="114" y="324" font-size="13.5" font-weight="600" fill="#1c1917">Room Ledger Schema &amp; Status</text>
+  <line x1="92" y1="340" x2="852" y2="340" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="114" y="366" font-size="11" font-weight="600" fill="#78716c">TABLE</text>
+  <text x="310" y="366" font-size="11" font-weight="600" fill="#78716c">PURPOSE</text>
+  <text x="740" y="366" font-size="11" font-weight="600" fill="#78716c">INTEGRITY</text>
+  <line x1="92" y1="378" x2="852" y2="378" stroke="#f5f5f4" stroke-width="1"/>
+
+  <g font-size="12.5" fill="#1c1917">
+    <text x="114" y="408" font-family="ui-monospace, monospace" font-weight="500">rooms &amp; tenants</text>
+    <text x="310" y="408" fill="#57534e">Occupancy, due days &amp; lifecycle tracking</text>
+    <rect x="740" y="393" width="82" height="22" rx="11" fill="#ecfdf5"/>
+    <text x="781" y="408" text-anchor="middle" font-size="11" fill="#047857" font-weight="500">Active</text>
+    <line x1="114" y1="426" x2="830" y2="426" stroke="#f5f5f4"/>
+
+    <text x="114" y="456" font-family="ui-monospace, monospace" font-weight="500">meter_readings</text>
+    <text x="310" y="456" fill="#57534e">Previous/current deltas &amp; unit billing</text>
+    <rect x="740" y="441" width="82" height="22" rx="11" fill="#ecfdf5"/>
+    <text x="781" y="456" text-anchor="middle" font-size="11" fill="#047857" font-weight="500">Checked</text>
+    <line x1="114" y1="474" x2="830" y2="474" stroke="#f5f5f4"/>
+
+    <text x="114" y="504" font-family="ui-monospace, monospace" font-weight="500">rent_charges</text>
+    <text x="310" y="504" fill="#57534e">Monthly rent ledger with unique periods</text>
+    <rect x="740" y="489" width="82" height="22" rx="11" fill="#ecfdf5"/>
+    <text x="781" y="504" text-anchor="middle" font-size="11" fill="#047857" font-weight="500">UNIQUE</text>
+    <line x1="114" y1="522" x2="830" y2="522" stroke="#f5f5f4"/>
+
+    <text x="114" y="552" font-family="ui-monospace, monospace" font-weight="500">payment_allocations</text>
+    <text x="310" y="552" fill="#57534e">Splits payments across rent &amp; electricity</text>
+    <rect x="740" y="537" width="82" height="22" rx="11" fill="#f0f9ff"/>
+    <text x="781" y="552" text-anchor="middle" font-size="11" fill="#0369a1" font-weight="500">FK Safe</text>
+    <line x1="114" y1="570" x2="830" y2="570" stroke="#f5f5f4"/>
+
+    <text x="114" y="600" font-family="ui-monospace, monospace" font-weight="500">ledger_entries</text>
+    <text x="310" y="600" fill="#57534e">Income &amp; expense journal tied to rooms</text>
+    <rect x="740" y="585" width="82" height="22" rx="11" fill="#fef3c7"/>
+    <text x="781" y="600" text-anchor="middle" font-size="11" fill="#b45309" font-weight="500">Audited</text>
+  </g>
+
+  <!-- Side Panel -->
+  <rect x="872" y="294" width="316" height="346" rx="10" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="894" y="324" font-size="13.5" font-weight="600" fill="#1c1917">Architecture Notes</text>
+  <line x1="872" y1="340" x2="1188" y2="340" stroke="#e7e5e4" stroke-width="1"/>
+  <g font-size="12.5" fill="#44403c">
+    <text x="894" y="376" font-weight="600" fill="#1c1917">Runtime</text>
+    <text x="894" y="396">Cloudflare Workers (edge API + static UI)</text>
+
+    <text x="894" y="438" font-weight="600" fill="#1c1917">Database</text>
+    <text x="894" y="458">Cloudflare D1 (SQLite) with integer paise</text>
+    <text x="894" y="476">math — zero floating-point rounding drift</text>
+
+    <text x="894" y="518" font-weight="600" fill="#1c1917">Storage &amp; Auth</text>
+    <text x="894" y="538">R2 document vault with expiry dates</text>
+    <text x="894" y="556">Salted password hash + full audit logs</text>
+
+    <rect x="894" y="586" width="272" height="34" rx="7" fill="#ffffff" stroke="#e7e5e4"/>
+    <text x="1030" y="608" text-anchor="middle" font-size="11.5" fill="#57534e" font-family="ui-monospace, monospace">schema_migrations · v1+</text>
+  </g>
+</svg>
